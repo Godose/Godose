@@ -48,6 +48,18 @@ currently:   "building villastellaresort.gr"
 
 ---
 
+## Currently Building
+
+> **Full-stack ordering & delivery platform.** My largest project so far: a complete
+> web application for a pizza restaurant, featuring online ordering, a live delivery
+> map, encrypted customer data, and an installable (offline-ready) PWA front-end.
+> Built with Python (Flask) and deployed to the cloud, it is currently being adapted
+> for use by a real business.
+>
+> **Stack:** `Python` · `Flask` · `JavaScript` · `PWA` · `Cloud`
+
+---
+
 ## Academic Background
 
 **Integrated Master, Department of Computer, Informatics and Telecommunications Engineering**
