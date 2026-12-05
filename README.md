@@ -112,12 +112,17 @@ and applied data systems.
 ## Activity & Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Godose&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9" alt="stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Godose&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=c9d1d9" alt="top langs" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Godose&theme=github_dark" alt="profile summary" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Godose&hide_border=true&background=0D1117&stroke=30363d&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=c9d1d9&dates=8b949e&sideNums=c9d1d9&currStreakNum=c9d1d9&dayLabels=8b949e" alt="streak" />
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Godose&theme=github_dark" alt="repos per language" />
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Godose&theme=github_dark" alt="most used languages" />
+</p>
+
+<p align="center">
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Godose&theme=github_dark" alt="stats" />
+  <img height="185" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Godose&theme=github_dark&utcOffset=3" alt="productive time" />
 </p>
 
 ---
