@@ -5,7 +5,7 @@
 
 <!-- ===================== HEADER BANNER ===================== -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:161b22&height=180&section=header&text=Theodosios%20Stamoglou&fontSize=42&fontColor=e6edf3&fontAlignY=42&desc=Software%20Developer%20%7C%20Computer%20Engineering%20Student&descSize=16&descColor=8b949e&descAlignY=64" alt="header"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:2563eb,100:06b6d4&height=190&section=header&text=Theodosios%20Stamoglou&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Computer%20Engineering%20Student&descSize=16&descColor=e0e7ff&descAlignY=58" alt="header"/>
 </p>
 
 <!-- ===================== TYPING SUBTITLE ===================== -->
@@ -74,25 +74,25 @@ and applied data systems.
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-161b22?style=flat-square&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-161b22?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-161b22?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=4B8BBE)
+![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=E76F00)
+![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square&logo=mysql&logoColor=00A3E0)
+![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css3&logoColor=2965F1)
 
 **Frameworks & Services**
 
-![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-161b22?style=flat-square&logo=cloudflare&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=3FCF8E)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-0d1117?style=flat-square&logo=cloudflare&logoColor=F38020)
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
 
 **Tools & Environments**
 
-![VS Code](https://img.shields.io/badge/VS%20Code-161b22?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-161b22?style=flat-square&logo=xampp&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-0d1117?style=flat-square&logo=visualstudiocode&logoColor=22A7F0)
+![Git](https://img.shields.io/badge/Git-0d1117?style=flat-square&logo=git&logoColor=F05032)
+![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=flat-square&logo=mysql&logoColor=00A3E0)
+![XAMPP](https://img.shields.io/badge/XAMPP-0d1117?style=flat-square&logo=xampp&logoColor=FB7A24)
 
 ---
 
@@ -134,11 +134,11 @@ and applied data systems.
     <img src="https://img.shields.io/badge/Website-villastellaresort.gr-58A6FF?style=flat-square&labelColor=0d1117&logo=googlechrome&logoColor=white" alt="website" />
   </a>
   <a href="https://www.linkedin.com/in/theodosios-stamoglou-44208a256">
-    <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=white" alt="linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="linkedin" />
   </a>
   <!-- Replace the # below with your email link -->
   <a href="#">
-    <img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=white" alt="email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="email" />
   </a>
 </p>
 
