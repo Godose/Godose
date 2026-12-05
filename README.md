@@ -28,36 +28,37 @@
 
 ---
 
-## About Me
+## Hello, I'm Theodosios
 
-I'm a 5th-year **Computer, Informatics & Telecommunications Engineering** student focused on building software that is both reliable and well-crafted — from production websites to real-time simulation systems.
+Software developer and 5th-year engineering student from Greece. I like turning ideas
+into reliable, well-crafted software, from production websites to real-time simulation
+systems. Always learning, always shipping.
 
-```python
-class Theodosios:
-    name         = "Theodosios Stamoglou"
-    alias        = "Godose"
-    role         = "Software Developer"
-    education    = "Computer, Informatics & Telecommunications Engineering (5th year)"
-    university   = "International Hellenic University"
-    based_in     = "Greece"
-    focus        = ["Web Development", "Digital Twins", "Data & Simulation"]
-    languages    = ["JavaScript", "Python", "Java", "SQL", "HTML/CSS"]
-    now_building = "villastellaresort.gr"
-    mindset      = "Clean code, real results, continuous learning."
+```yaml
+name:        Theodosios Stamoglou
+alias:       Godose
+role:        Software Developer
+studying:    Computer, Informatics & Telecommunications Engineering (5th year)
+university:  International Hellenic University
+location:   "Greece"
+focus:       [Web Development, Digital Twins, Data & Simulation]
+toolbox:     [JavaScript, Python, Java, SQL, HTML/CSS]
+currently:   "building villastellaresort.gr"
 ```
 
 ---
 
-## Education
+## Academic Background
 
-**Integrated Master — Department of Computer, Informatics and Telecommunications Engineering**
+**Integrated Master, Department of Computer, Informatics and Telecommunications Engineering**
 *International Hellenic University* · 5th year (in progress)
 
-Core areas: software engineering, algorithms, databases, networks & telecommunications, and applied data systems.
+Main areas: software engineering, algorithms, databases, networks & telecommunications,
+and applied data systems.
 
 ---
 
-## Tech Stack
+## Technologies
 
 **Languages**
 
@@ -83,20 +84,20 @@ Core areas: software engineering, algorithms, databases, networks & telecommunic
 
 ---
 
-## Featured Projects
+## Selected Work
 
 | Project | Description | Stack |
 | :------ | :---------- | :---- |
-| **[Villa Stella Resort](https://villastellaresort.gr)** | Production resort website with an online booking system and email integration — live in production | `HTML` · `CSS` · `JavaScript` · `Supabase` · `Cloudflare` |
-| **[Acropolis Museum — Explore & Discover](https://github.com/Godose/acropolis-museum-explorer)** | Interactive museum explorer prototype for browsing and discovering exhibits | `HTML` · `CSS` · `JavaScript` |
-| **[Lidl Parking — Digital Twin](https://github.com/Godose/lidl-parking-digital-twin)** | Software-in-the-loop digital twin that simulates and visualizes a parking lot's occupancy | `Python` · `HTML` |
+| **[Villa Stella Resort](https://villastellaresort.gr)** | Production resort website with an online booking system and email integration (live in production) | `HTML` · `CSS` · `JavaScript` · `Supabase` · `Cloudflare` |
+| **[Acropolis Museum: Explore & Discover](https://github.com/Godose/acropolis-museum-explorer)** | Interactive museum explorer prototype for browsing and discovering exhibits | `HTML` · `CSS` · `JavaScript` |
+| **[Lidl Parking: Digital Twin](https://github.com/Godose/lidl-parking-digital-twin)** | Software-in-the-loop digital twin that simulates and visualizes a parking lot's occupancy | `Python` · `HTML` |
 | **[Complete Search Engine](https://github.com/Godose/Complete-Search-Engine)** | A full-featured search engine web application | `JavaScript` |
 | **[Image Search Engine](https://github.com/Godose/Image-Search-Engine)** | Image search and browsing with a clean interface | `CSS` · `JavaScript` |
 | **[GameJava](https://github.com/Godose/GameJava)** | A desktop game built in Java | `Java` |
 
 ---
 
-## GitHub Statistics
+## Activity & Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Godose&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9" alt="stats" />
@@ -109,21 +110,21 @@ Core areas: software engineering, algorithms, databases, networks & telecommunic
 
 ---
 
-## Contact
+## Get in Touch
 
 <p align="center">
   <a href="https://villastellaresort.gr">
     <img src="https://img.shields.io/badge/Website-villastellaresort.gr-58A6FF?style=flat-square&labelColor=0d1117&logo=googlechrome&logoColor=white" alt="website" />
   </a>
-  <!-- Replace the # below with your real links -->
   <a href="https://www.linkedin.com/in/theodosios-stamoglou-44208a256">
     <img src="https://img.shields.io/badge/LinkedIn-161b22?style=flat-square&logo=linkedin&logoColor=white" alt="linkedin" />
   </a>
+  <!-- Replace the # below with your email link -->
   <a href="#">
     <img src="https://img.shields.io/badge/Email-161b22?style=flat-square&logo=gmail&logoColor=white" alt="email" />
   </a>
 </p>
 
 <p align="center">
-  <sub>Thanks for visiting — feel free to explore my work and reach out.</sub>
+  <sub>Thanks for stopping by. Feel free to explore my work and reach out.</sub>
 </p>
