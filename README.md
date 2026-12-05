@@ -5,13 +5,13 @@
 
 <!-- ===================== HEADER BANNER ===================== -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:161b22&height=180&section=header&text=Theodosios%20Stamoglou&fontSize=42&fontColor=e6edf3&fontAlignY=42&desc=Computer%20%26%20Informatics%20Engineering%20Student%20%E2%80%94%20Software%20Developer&descSize=16&descColor=8b949e&descAlignY=64" alt="header"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:161b22&height=180&section=header&text=Theodosios%20Stamoglou&fontSize=42&fontColor=e6edf3&fontAlignY=42&desc=Software%20Developer%20%7C%20Computer%20Engineering%20Student&descSize=16&descColor=8b949e&descAlignY=64" alt="header"/>
 </p>
 
 <!-- ===================== TYPING SUBTITLE ===================== -->
 <p align="center">
   <a href="https://github.com/Godose">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=640&lines=5th-year+Computer+Engineering+student;Software+Developer+building+production+systems;Clean+code%2C+real+results." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&pause=1500&color=58A6FF&center=true&vCenter=true&width=640&lines=5th-year+Computer+Engineering+student;Software+Developer+building+production+systems" alt="Typing SVG" />
   </a>
 </p>
 
